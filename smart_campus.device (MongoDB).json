@@ -1,0 +1,69 @@
+[{
+  "_id": {
+    "$oid": "6a1563ab3d8a802d26e2915d"
+  },
+  "device_id": "GATEWAY_01",
+  "battery": 90,
+  "status": "active",
+  "sensors_attached": [
+    "humidity",
+    "soil_moisture",
+    "light_level",
+    "light_level"
+  ],
+  "active_warnings": [
+    {
+      "code": 505,
+      "severity": "critical"
+    }
+  ],
+  "transmission_count": 103
+},
+{
+  "_id": {
+    "$oid": "6a1563c93d8a802d26e2915e"
+  },
+  "device_id": "GATEWAY_01",
+  "battery": 85,
+  "status": "active",
+  "sensors_attached": [
+    "temperature",
+    "humidity",
+    "soil_moisture"
+  ],
+  "active_warnings": [
+    {
+      "code": 102,
+      "severity": "low"
+    },
+    {
+      "code": 505,
+      "severity": "critical"
+    }
+  ],
+  "transmission_count": 100
+},
+{
+  "_id": {
+    "$oid": "6a156c983d8a802d26e2915f"
+  },
+  "device_id": "GATEWAY_01",
+  "battery": 85,
+  "status": "active",
+  "sensors_attached": [
+    "temperature",
+    "humidity",
+    "soil_moisture"
+  ],
+  "active_warnings": [
+    {
+      "code": 102,
+      "severity": "low"
+    },
+    {
+      "code": 505,
+      "severity": "critical"
+    }
+  ],
+  "transmission_count": 100
+}]
